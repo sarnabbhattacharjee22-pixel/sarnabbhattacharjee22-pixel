@@ -100,21 +100,12 @@
 
   <br><br>
   
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarnabbhattacharjee22-pixel&layout=compact&theme=transparent&bg_color=3A0710&title_color=FFFDF7&text_color=F5EFE3&border_color=5A0F1B&hide_border=false" width="48%" alt="Top Languages" />
   
 </div>
 
 <br>
 
 ---
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=sarnabbhattacharjee22-pixel&bg_color=0d0b0c&color=fffdf7&line=7a1f2b&point=d8c3a5&area_color=5a0f1b&area=true&hide_border=true"
-    width="95%"
-    alt="GitHub Activity Graph"
-  />
-</p>
 
 <br>
 
